@@ -31,6 +31,11 @@ affiliations:
    index: 1
 
 date: 27.01.2025
+reviewers:
+  - github: EwoutH
+    given-names: Ewout
+    surname: ter Hoeven
+    orcid: 0009-0002-0805-3425
 
 bibliography: paper.bib
 ---
